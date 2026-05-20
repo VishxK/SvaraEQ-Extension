@@ -1,4 +1,4 @@
-# SvaraEQ Widget
+# SvaraEQ 
 
 SvaraEQ Widget is a lightweight Chrome/Edge extension that injects a small EQ widget into YouTube watch pages. It runs as a content script on matching pages and loads `content.js` and `style.css`.
 
@@ -26,6 +26,5 @@ SvaraEQ Widget is a lightweight Chrome/Edge extension that injects a small EQ wi
 - Reload the extension in the browser after changes.
 
 ## Notes
-- This project currently targets YouTube watch pages only. Update the `matches` array in `manifest.json` to change where the script runs.
+- This project currently targets YouTube watch pages only.
 
-If you want, I can add a basic `LICENSE` file or expand the README with usage screenshots and developer notes. 
